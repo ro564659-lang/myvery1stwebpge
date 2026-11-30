@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologías de la Información y la Comunicación</title>
+    <style>
+        /* ==========================================
+           Desarrollado por: Camila Rodríguez Badillo
+           ========================================== */
+
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            position: relative;
+        }
+
+        /* Marca de agua visual flotante */
+        .marca-agua {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            font-family: 'Georgia', serif;
+            font-size: 1rem;
+            font-weight: bold;
+            color: rgba(0, 0, 0, 0.25);
+            z-index: 1000;
+            pointer-events: none; /* Para que no interfiera con clics */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transform: rotate(-5deg);
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ==========================================
+           ESTILO DEL TÍTULO PRINCIPAL
+           ========================================== */
+        .titulo-bloque {
+            /* FONDO DEL TÍTULO */
+            background-image: url("header.jpg");
+            background-size: cover;
+            background-position: center;
+            border: 6px solid #000;
+            padding: 50px 30px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .titulo-bloque h1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: clamp(2rem, 6vw, 4.5rem);
+            font-weight: 900;
+            color: #000;
+            text-align: left;
+            line-height: 1.1;
+            margin: 0;
+            letter-spacing: -1px;
+            text-shadow: 2px 2px 8px rgba(255,255,255,0.8);
+        }
+
+        .texto-rosa {
+            color: #d98cb3; 
+        }
+
+        /* Estilos */
+        h2 {
+            color: #2c3e50;
+            font-size: 1.6rem;
+            margin-top: 40px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+
+        p {
+            text-align: justify;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        /* Imágenes del contenido */
+        .imagen-contenido {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Responsive*/
+        @media (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+            .titulo-bloque {
+                padding: 30px 15px;
+                border: 4px solid #000;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Marca de agua -->
+    <div class="marca-agua">Camila Rodríguez Badillo</div>
+
+    <!-- Marca de agua 2 -->
+    <!-- Creado y diseñado por Camila Rodríguez Badillo -->
+
+    <div class="container">
+        
+        <!-- TÍTULO PRINCIPAL -->
+        <div class="titulo-bloque">
+            <h1>
+                Tecnologías de la<br>
+                información y <span class="texto-rosa">la</span><br>
+                comunicación
+            </h1>
+        </div>
+
+        <!-- Subtítulo 1 -->
+        <h2>Identifica el mundo de las TIC</h2>
+
+        <!-- Imagen relacionada -->
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Tecnologías" class="imagen-contenido">
+
+        <!-- Contenido 1 -->
+        <p>Inicio: Tecnología y sociedad, teléfono, computador e internet, relación de la sociedad con la tecnología.</p>
+
+        <p>Las áreas de la información y de la comunicación se han beneficiado gracias al desarrollo de las tecnologías de la información y la comunicación; han abierto muchas posibilidades donde la distancia ya no es un impedimento de la comunicación y el desarrollo de actividades entre personas que están en espacios diferentes.</p>
+
+        <p>Evolución de las tecnologías existentes, beneficios de la tecnología en la sociedad actual. La tecnología es un cambio constante: inteligencia artificial, tecnología Smart, teléfono fijo, teléfono móvil (2G, 3G, 4G, 5G, smartphone).</p>
+
+        <p>Sistemas operativos (iOS, Android y Windows), mundo hiperconectado, tecnologías emergentes (drones, internet de las cosas, Smart, realidad aumentada). Las TIC: condiciones de uso de las TIC en zonas rurales, urbanas, países en desarrollo y desarrollados. Nueva dinámica de transformación (acceso a TIC): usuarios / proveedor de tecnologías / servicios tecnológicos.</p>
+
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80" alt="Mundo hiperconectado" class="imagen-contenido">
+
+        <!-- Subtítulo 2 -->
+        <h2>Hardware al servicio de la sociedad moderna</h2>
+
+        <!-- Contenido 2 -->
+        <p>Equipos de cómputo personal, origen de las computadoras (PC y MAC), características de las primeras computadoras, dispositivos móviles: smartphone, tabletas, Android, iOS, Windows, Smart, divises, redes de comunicación, redes de computadoras, características (LAN, MAN y WAN), tecnología alámbrica e inalámbrica, infraestructura de comunicación e intercambio de información. Tecnologías 2G, 3G, 4G, wifi y wimax, redes alámbricas, inalámbricas, bluetooth, NFC, RFID, tarjetas de red, módem, switch, router, intercambio de información entre automóviles, consolas, información privada, video y audio.</p>
+
+        <p>Plataformas de software que hacen funcionar computadoras y dispositivos, sistemas operativos y su interacción con el hardware, función del software en las computadoras y otros dispositivos, aplicaciones que cubren las necesidades de las personas y organizaciones (CURP, SAT, plataforma Garza y de otras organizaciones) y ámbitos, internet de las cosas, aplicaciones de Cisco.</p>
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Hardware y componentes" class="imagen-contenido">
+        
+    </div>
+
+</body>
+</html>
